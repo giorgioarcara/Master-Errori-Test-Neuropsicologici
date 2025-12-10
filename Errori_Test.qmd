@@ -1,0 +1,900 @@
+---
+title: ""
+author: "Giorgio Arcara"
+date: ""
+format:
+  beamer:
+    theme: metropolis
+    keep-tex: false
+incremental: false
+header-includes:
+  \setbeamerfont{title}{size=\large}
+  \usepackage{hyperref}
+  \setbeamertemplate{footline}[frame number]
+  \usepackage{multirow}
+  \usepackage{booktabs}
+  \usepackage{graphicx}
+  \usepackage{hyperref}
+
+
+---
+
+```{=latex}
+% TITLE SLIDES
+\title{\Large Errori comuni\\ nell'utilizzo di test neuropsicologici\\ }
+\author{Giorgio Arcara,\\ Università di Padova \\ IRCCS San Camillo, Venezia}
+
+\titlegraphic{
+
+\vspace*{7cm}
+\includegraphics[scale=0.15]{Figures/LogoSanCamilloIRCCS_Unipd_alpha.png}
+\begin{center}
+\vspace{-2.2em}
+\includegraphics[scale=0.15]{Figures/CC_license_3_0.png}
+\end{center}
+}
+\date{29/11/2025}
+\maketitle
+```
+
+
+## Qualche anno fa
+\center
+
+![](Figures/Tesi_Master.png){fig-align="center" width="40%"}
+2006
+
+
+## L'errore umano
+![](Figures/Reason.jpg){fig-align="center" width="40%"}
+
+## Tipi di errori secondo Reason
+
+```{=latex}
+\begin{enumerate}
+\item \textbf{Slips} (sviste) \pause
+\item \textbf{Lapses} (dimenticanze) \pause
+\item \textbf{Mistakes}  (errori di pianificazione) \pause
+\item \textbf{Violations} (deviazioni intenzionali)
+\end{enumerate}
+```
+
+## Mistakes
+
+- **mistakes basati su regole**: applicare una regola errata.
+- **mistakes basati su conoscenze**: applicare conoscenze sbagliate o non applicare le conoscenze.
+
+## 7 errori da non commettere
+\small
+
+1. Dimenticarsi che si trattano concetti psicologici.
+
+2. Fidarsi del nome del test per stabilire cosa misura.
+
+3. Assumere che i test abbiano precisione perfetta.
+
+4. Usare il confronto con una soglia come dimostrazione di deficit.
+
+5. Dimenticarsi della differenza tra campione e popolazione.
+
+6. Inferire il cambiamento nel tempo usando metodi inappropriati.
+
+7. Dimenticarsi di integrare altre informazioni con i risultati dei test.
+
+
+## Primo errore
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Dimenticarsi che si trattano concetti psicologici}}
+\end{center}
+```
+
+
+## Definizione di test
+```{=latex}
+\setlength{\fboxrule}{1.5pt}
+
+"Un test è una
+\alt<2->{\fcolorbox{red}{white}{\rule{0pt}{12pt}\hspace{2pt}procedura sistematica\hspace{2pt}}}{procedura sistematica}
+per\\
+\alt<3->{\fcolorbox{red}{white}{\rule{0pt}{12pt}\hspace{2pt}l’osservazione del comportamento\hspace{2pt}}}{l’osservazione del comportamento}
+di una persona e per la sua
+\alt<4->{\fcolorbox{red}{white}{\rule{0pt}{12pt}\hspace{2pt}descrizione con l’aiuto di una scala numerica\hspace{2pt}}}{descrizione con l’aiuto di una scala numerica}
+o un sistema di categorie."
+
+\begin{flushright}
+  \emph{(Cronbach, 1990, p.32)}
+\end{flushright}
+\pause
+
+\onslide<5->{
+\begin{flushright}
+  \begin{figure}
+    \includegraphics[scale=0.05]{Figures/triangle.png}
+  \end{figure}
+\end{flushright}
+
+L’interesse non è mai nel comportamento in sé ma nel \textbf{costrutto} misurato da quel comportamento.
+
+\textbf{Costrutto}: un concetto psicologico non osservabile 
+}
+
+```
+## Cosa sono i test
+
+I test cognitivi/neuropsicologi utilizzati in ambito del neurosviluppo, sono principalmente test di *performance massima* (o prestazione massima) 
+
+Essi presentano alcune caratteristiche (che discuteremo nel corso). Sono diversi da questionari o test di *risposta tipica*.
+
+
+## Cosa sono i test
+```{=latex}
+\begin{figure}
+  \includegraphics[scale=0.3]{Figures/measurement_diagramma.png}
+\end{figure}
+
+\begin{flushright}
+ \scriptsize (Da Mondini, Cappelletti, Arcara, 2022)
+\end{flushright}
+
+\textbf{Costrutto}: Concetto psicologico non osservabile direttamente
+
+```
+
+## Psicometria
+
+La disciplina che si occupa di misurazione di concetti psicologici è la **Psicometria**. \pause
+
+Esistono concetti importanti trattati dalla Psicometria. Nella **Teoria Classica dei Test**, il framework più diffuso per i test in neuropsicologia clinica, i concetti principali sono **Validità** e **Affidabilità**. 
+
+## Non sempre costrutti
+In certi casi non si trattano tecnicamente costrutti (es. probabilità di far parte di un gruppo con una certa patologia)
+
+## Secondo errore
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Fidarsi del nome del test per stabilire cosa misura.}}
+\end{center}
+```
+
+## Domanda
+
+```{=latex}
+\large
+\begin{center}
+\textit{Cosa misura il MoCA?}
+\end{center}
+```
+
+
+## Il MoCA e altri test
+Nell'identificare su cosa si basa un test, è comune fare l'errore di bassarsi sull'intuito o solo sul nome.
+
+\pause
+Nel paper originale Nasreddine et al., 2005. 
+Il MoCA era uno strumento capace di discriminare tra MCI, AD e, controlli.
+
+Non c'è nessuna problema che possa essere un buon test per misurare aspetti cognitivi globali. \pause
+
+Anche il MMSE (Folstein et al., 1975), nasceva per distinguere Demenze da Depressione, ma è comunemente utilizzato come test generale di funzionamento cognitivo.
+
+
+## Validità
+
+La validità è la qualità di un test di misurare ciò che effettivamente vuole misurare. Il termine validità è sempre riferito ad un’**utilizzo** che si fa dei punteggi.
+\vfill \pause
+Non ha senso dire che **un test è valido**
+\vfill \pause
+
+```{=latex}
+\begin{center}
+\tikz[baseline=(t.base)]{
+  \node[inner sep=0pt, outer sep=0pt, anchor=base] (t)
+    {\emph{"usa questo test! è stato validato!"}};
+  \draw[red, thick] ([yshift=0.4em]t.south west) -- ([yshift=0.4em]t.south east);
+}
+\end{center}
+```
+
+## Tipi di validità
+
+- Validità di facciata
+- Validità di contenuto
+- Validità di costrutto (validità convergente/divegente)
+- Validità di criterio
+- Validità ecologica
+
+<br>
+\small
+\vfill
+Esistono diverse classificazioni di validità e affidabilità. Quella presentata è solo una delle possibili classificazioni. 
+Nelle prossime slides approfondisco due importanti tipi di Validità.
+
+## Validità di costrutto 1/2
+
+**Validità di costrutto**: indaga quanto il test misura effettivamente il costrutto che intende misurare valutando corenza interna degli item, oppure correlazione con altri test.
+
+È anche chiamata validità _convergente/divergente_, perché se il test misura in maniera appropriata ciò che vuole misurare dovrebbe avere punteggi coerenti con quelli di altri test che misurano lo stesso costrutto e indipendenti da quelli che misurano altri costrutti (si vedano \hyperlink{frame:aggiuntivi}{\textbf{\underline{Materiali Aggiuntivi}}}).
+
+
+## Validità di costrutto 2/2
+
+Non esistono valori minimi, ma dovrebbe essere riportata la correlazione con test di altri test e il valore dovrebbe essere ragionevolmente alto (almeno $\mathbf{\geq 0.40}$, correlazione moderata).
+
+Dovrebbero inoltre esserci prove su un'adeguata **struttura fattoriale**, se pertinente.
+
+## Validità di costrutto 3/3
+
+In senso generale il test dovrebbe darci prove empiriche (evidence based), che sta misurando ciò che intende misurare.
+
+## Validità di criterio 1/2
+
+È la capacità di un test di riuscire a prevedere un punteggio esterno (oppure una classificazione), detta **criterio**.
+
+Il criterio può essere il punteggio ad un test oppure una classificazione categoriale (appartenere al gruppo di pazienti con MCI).
+
+## Validità di criterio 2/2
+
+La validità di criterio essere distinta in **concorrente** se il criterio è misurato nello stesso momento (es. un test breve è in grado di riflettere la classificazione di una batteria molto lunga), o **predittiva** se lo scopo è predire un evento futuro (es. predire il rischio di perdere il lavoro dopo il TBI).
+
+## Validità di criterio 3/3
+
+La validità di criterio è spesso espressa come correlazione (se criterio è continuo). In tal caso valori desiderabili sono $\mathbf{\geq 0.80}$ .
+
+In caso il criterio è una variabile categoriale sono spesso riportare Sensibilità/Specificità o altre caratteristiche. In tal caso i valori dovrebbero essere alti (almeno $\mathbf{\geq 0.80}$ di Sensibilità e di Specificità). Valori più bassi indicano classificazioni non soddisfacenti.
+
+## Altro su Validità
+In generale per qualsiasi test **dovremmo avere evidenza che stia misurando ciò che intende misurare**.
+\pause
+Un test può essere Valido per più scopi (avere evidenze scientifiche che misura bene l'attenzione, ma anche che è in grado di distinguere bambini con sviluppo tipico da quelli con sviluppo atipico)
+
+Vedi \hyperlink{frame:aggiuntivi}{\textbf{\underline{Materiali Aggiuntivi}}}. per ulteriori informazioni su Validità.
+
+## Terzo errore
+
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Assumere che i test abbiano precisione perfetta}}
+\end{center}
+```
+
+## Un esempio dalla vita quotidiana
+```{=latex}
+\begin{columns}
+\column{0.5\textwidth}
+\begin{figure}
+\includegraphics[scale=0.1]{Figures/termometro_orecchio.png}
+\end{figure}
+
+\column{0.5\textwidth}
+\begin{figure}
+\includegraphics[scale=0.1]{Figures/termometro_mercurio.png}
+\end{figure}
+\end{columns}
+\pause
+\begin{center}
+\emph{quando usiamo strumenti di misurazione è utile e importante conoscerne le caratteristiche}
+\end{center}
+```
+
+## Affidabilità
+
+L’**Affidabilità** (o **Attendibilità**) è la qualità di un test di fornire punteggi consistenti in diverse misurazioni, e può essere quindi intesa come la precisione di un test.
+
+## Tipi Affidabilità
+
+- Affidabilità test-retest
+- Affidabilità inter-rater
+- Affidabilità split-half
+- Consistenza Interna
+
+## Affidabilità test-retest
+
+È la qualità di un test di fornire informazioni consistenti in diverse misurazioni, assumendo che non ci sia stato un cambiamento in ciò che è misurato.
+\pause
+È spesso considerata la più importante delle affidabilità.
+
+## Come valutare affidabilità test-retest
+
+L'affidabilità dovrebbe essere il più possibile alta:
+
+- valori $\mathbf{\geq 0.80}$ se si usa coefficiente di correlazione di Pearson.
+- valori $\mathbf{\geq 0.70}$ se si usa Intraclass Correlation Coefficient (ICC)
+
+Valori più bassi indicano in generale un test meno preciso.
+
+
+## Nota su affidabilità test-retest
+![](Figures/triangle.png){fig-align="center" width="15%"}
+L'affidabilità test-retest non è una misura di quanto possiamo usare il test per misure ripetute, ma semplicemente quanto il test è preciso.
+
+
+## Nota su affidabilità test-retest
+\small
+Due test con diversa affidabilità test-retest e l'impatto su valutazioni singole.
+
+![](Figures/affidabilità_test_retest.png){fig-align="center" height="80%"}
+
+## Affidabilità inter-rater
+
+È la qualità di un test di fornire informazioni consistenti, indipendentemente da chi effettua la valutazione.
+
+L'affidabilità inter-rater è associata ad alta _oggettività_.
+
+## Come valutare affidabilità inter-rater
+
+L'affidabilità inter-rater dovrebbe essere il più possibile alta:
+
+- valori $\mathbf{\geq 0.70}$ di Intraclass Correlation Coefficient (ICC)
+
+Valori più bassi indicano in generale un test più dipendente dall'osservatore.
+
+## Valutare affidabilità di un test
+
+Come per validità, **idealmente vorremmo avere più informazioni possibili su affidabilità del test.**
+
+
+## Quarto errore
+
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Usare il confronto con una soglia, come una prova definitiva di deficit}}
+\end{center}
+```
+
+## L'utilizzo di dati normativi
+
+Un punteggio al test in sé ci dice poco. Diventa più informativo quando viene comparato rispetto ad un gruppo di riferimento.
+
+In particolare, il confronto con i dati normativi, nel caso di disturbi del neurosviluppo ci aiuta a identificare, tramite delle inferenze, possibili **deficit**. 
+
+## Parentesi terminologica: deficit e danni cognitivi
+\small
+
+Deficit e danni **non sono sinonimi**:
+
+\pause
+**Deficit (cognitivo)**: una mancanza/difetto funzionale sul piano cognitivo quando paragonato con un gruppo di riferimento (spesso i pari) o una traiettoria di sviluppo attesa. Es. una persona che non è in grado di leggere come ci si atteso (con vista integra) ha un possibile disturbo (dislessia).
+
+\pause
+**Danno (cognitivo)**: un peggioramento di un'abilità cognitiva rispetto ad una condizione precedentemente raggiunta, in seguito ad un evento (può essere puntuale nel tempo, come un trauma, o non localizzabile, es. una malattia degenerativa).
+\vspace{1em}
+
+\footnotesize
+NOTA: questa non è necessariamente una terminologia condivisa. L’aspetto importante è però distinguere concettualmente questi due tipi di possibilità.
+
+## Parentesi terminologica: disturbi evolutivi e acquisiti
+
+A livello di terminologia distinguiamo inoltre:
+
+**disturbo evolutivo**: disturbo persistente che insorge durante lo sviluppo senza una causa specifica.
+
+**disturbo acquisito**: disturbo che si manifesta in seguito ad un evento specifico o una patologia acquisita.
+
+
+## Nota terminologica
+
+Indicherò di seguito _deficit_, come il problema funzionale, mentre con _disturbo_, la categoria diagnostica a cui il deficit è ricondotto.
+
+
+
+## Significato dei punteggi 1/3
+```{=latex}
+\begin{center}
+\begin{figure}
+\includegraphics[scale=0.06]{Figures/triangle.png}
+\end{figure}
+\end{center}
+```
+
+I punteggi grezzi sono poco informativi non solo perché i valori dipendono dal range dei punteggi (che spesso è arbitrario), ma anche perché un punteggio alto o basso dipende molto da quanto il test è difficile (o facile). 
+
+\textbf{Per trarre informazioni utili, i punteggi ai test si confrontano spesso con dei dati di riferimento che ci aiutano a classificare la prestazione}. 
+
+## Trasformazione punteggi in percentili 2/3
+```{=latex}
+\begin{center}
+\begin{figure}
+\includegraphics[scale=0.06]{Figures/triangle.png}
+\end{figure}
+\end{center}
+```
+\small
+Per trasformare i punteggi ad un test cognitivo in qualcosa di interpretabile e utile spesso si effettua una trasformazione dal punteggio grezzo \underline{alla percentuale di campione o popolazione\footnote{approfondiremo questa differenza dopo}} \underline{che ottiene quel punteggio o un punteggio inferiore}.
+
+Nel contesto dei test, questo processo è anche chiamato **standardizzazione**\footnote{non amo il termine standardizzazione perché penso sia un termine che può creare confusione con trasformazione in punti-z}
+
+## Percentili e cut-off
+
+Il valore che delimita una certa percentuale è detto il **percentile** (es. il 15° percentile è il valore che delimita il 15% delle prestazioni più basse)
+\pause
+
+Tra i percentili rivestono particolare rilevanza alcuni specifici, spesso chiamati **cut-off di normalità**, che in genere è il valore che delimita il **5% delle prestazioni peggiori (5° percentile)**. 
+
+## Cut-off e variabilità
+
+In ambito di sviluppo il cut-off può essere varaibile! E questo crea un impatto su interpretazione.
+Ad esempio, in alcuni test è **-2 SD** (corirrisponde a **2.2%** performance peggiori).
+
+In alcuni test può essere diverso (es. **-1,5** che è circa il **7%** delle performance peggiori)
+
+
+## Arbitrarietà del cut-off
+![](Figures/triangle.png){fig-align="center" width="15%"}
+
+
+Da notare che la soglia del **5%** è arbitraria e non ha in sé nessun significato clinico
+(è analogo al al valore alpha in statistica che è arbitrariamente posto a 0.05)
+
+
+## Consultare risultati o cut-off
+
+Spesso i percentili corrispondenti ai punteggi (o i cut-off) sono riportati in tabelle, indipendentemente dal metodo usato per calcolarli. Di recente sono sempre più diffusi software che trasformano i punteggi e confrontano in maniera automatica con i cut-offs.
+
+## Esempio di cut-off riportati in tabelle
+
+![](Figures/cutoff_humor.png){width="90%" fig-align="center"}
+\begin{flushright}
+  Da APACS (Arcara \& Bambini, 2016)
+\end{flushright}
+
+## Raccolta di dati normativi
+```{=latex}
+\begin{center}
+\begin{tikzpicture}
+
+% --- Your figure -------------------------------------------------------
+\node (img) at (0,0) {\includegraphics[width=0.7\textwidth]{Figures/dati_normativi.png}};
+
+% Top-left
+\only<1>{\fill[white] (-3.5,3) rectangle (0,0);}
+
+% Top-right
+\only<1-2>{\fill[white] (-0.2,3) rectangle (3,0);}
+
+% Bottom-left
+\only<1-3>{\fill[white] (-3.5,0) rectangle (0,-3);}
+
+% Bottom-right
+\only<1-4>{\fill[white] (-0.2,0) rectangle (3,-3);}
+
+
+\end{tikzpicture}
+\end{center}
+\onslide<5> % <-- forces slide 5 to exist
+La linea verticale indica il \textbf{cut-off di normalità}.
+
+\pause
+```
+
+
+## Il significato di cut-off di normalità
+
+```{=latex}
+\begin{columns}
+\column{0.8\textwidth}
+
+Il cut-off è un punteggio particolarmente basso che osserviamo in pochi soggetti normali e che pertanto \underline{inferiamo} sia segno di un deficit cognitivo (talvolta, più nell'adulto, di un "danno").
+\vspace{1em}
+
+In genere il cut-off è definito (arbitrariamente) come il valore che delimita il 5\% dei punteggi più bassi. 
+\vspace{1em}
+
+NOTA: Il cut-off NON ci indica la probabilità che il soggetto sia normale o abbia un danno cognitivo (Vedi \hyperlink{frame:aggiuntivi}{\textbf{\underline{Materiali Aggiuntivi}}})
+
+
+\column{0.2\textwidth}
+
+\begin{figure}
+\includegraphics[scale=0.05]{Figures/triangle.png}
+\end{figure}
+\end{columns}
+```
+
+## Domanda
+
+```{=latex}
+\center 
+
+\emph{Immaginate di testare 100 lavoratori in un'azienda con un test di memoria che i dati normativi siano stati ottenuti su persone sane. Immaginate inoltre di sapere con certezza (è un esperimento mentale) che i lavoratori siano tutti senza alcun deficit}
+\pause
+\emph{che percentuale di lavoratori vi aspettate cada al di sotto del cut-off del 5° percentile nel test di memoria?}
+```
+
+## Una domanda "trabocchetto"
+![](Figures/triangle.png){fig-align="center" width="15%"}
+
+Un aspetto controintuitivo dei cut-off di normalità (quando ottenuti solo su sani), è che anche i sani possono andare sotto cut-off e questo è assolutamente previsto dal modo in cui sono definiti (specie se il campione normativo è composto di soli sani).
+
+La risposta corretta è circa il 5% degli individui testati.
+
+## Andare sotto il cut-off $\neq$ avere un deficit
+
+![](Figures/triangle_2.png){fig-align="center" width="35%"}
+
+**Andare sotto il cut-off (5° percentile) non significa necessariamente avere un deficit**
+\pause
+
+Da un punto di vista psicometrico significa avere una performance che è improbabile osservare nel gruppo di riferimento.
+
+## Parentesi
+  
+\textbf{Standardizzare (trasformare in z-score) a volte è anche detto "normalizzare", ma non rende la distribuzione \textit{normale}!}
+
+![](Figures/distribuzioni_normalizzate.png){width="100%" fig-align="center"}
+
+## Metodi non parametrici (base) per il calcolo dei cut-off
+
+I **percentili non parametrici** sono il metodo più diffuso di calcolo dei cut-off nel caso di distribuzioni non normali.
+
+\pause
+Lo svantaggio dell’utilizzo di percentili è che non è possibile usare formule rapide per ricavare cut-off a diverse percentuli (ad esempio il 20% dei punteggi peggiori) ma è necessario avere a disposizione tutti i dati (se il test non fornisce questi valori non è possibile avere una classificazione più precisa, es. la prestazione è il 3% o il 2% o l'8%, etc.)
+
+## Tabelle e fasce 
+
+I dati normativi del neurosviluppo che usano z-score oppure percentili non parametrici usano spesso tabelle divise per anno di età.
+
+Questo però crea un problema e cioè **gradini arbitrari** tra fasce. Es. 3-4 anni e poi 5. Con questi gradini ad un piccolo cambiamento di età può corrispondere importanti cambiamenti nei percentili/cut-offs.
+
+## Esempio Tabella 1
+
+\scriptsize
+
+ Percentile | Età 8 | Età 9 | Età 10 |
+|------------|-------|--------|--------|
+| N         | 100    | 100   | 100 |
+| Media          | 20    | 24     | 20     |
+| SD         | 2    | 5     | 6     |
+
+
+\pause
+\normalsize
+un punteggio di 18 per un bambino di 9 anni.
+
+Z = (18 - 24) / 5 = - 1.2
+\pause
+
+Z pari a -1.2 corrisponde al **11.5°** percentile.
+
+(cercate online conversione punteggi z a percentile).
+
+
+## Esempio tabella 2
+\scriptsize
+
+ Percentile | Età 8 | Età 9 | Età 10 |
+|------------|-------|--------|--------|
+| 5          | 12    | 14     | 16     |
+| 10         | 14    | 16     | 18     |
+| 15         | 15    | 18     | 20     |
+| 20         | 16    | 19     | 22     |
+| 25         | 17    | 20     | 23     |
+| 30         | 18    | 21     | 24     |
+| 35         | 19    | 22     | 25     |
+| 40         | 20    | 23     | 26     |
+| 45         | 21    | 24     | 27     |
+| 50         | 22    | 25     | 28     |
+| 55         | 23    | 26     | 29     |
+| 60         | 24    | 27     | 30     |
+| 65         | 25    | 28     | 31     |
+| 70         | 26    | 29     | 32     |
+| 75         | 27    | 30     | 33     |
+| 80         | 28    | 31     | 34     |
+| 85         | 29    | 32     | 35     |
+| 90         | 30    | 33     | 36     |
+
+
+## Esempio tabella 3
+\scriptsize
+
+Percentile | Età 15-20 | Età 21-30 | Età 31-40 |
+|------------|-------|--------|--------|
+| 5          | 12    | 14     | 16     |
+| 10         | 14    | 16     | 18     |
+| 15         | 15    | 18     | 20     |
+| 20         | 16    | 19     | 22     |
+| 25         | 17    | 20     | 23     |
+| 30         | 18    | 21     | 24     |
+| 35         | 19    | 22     | 25     |
+| 40         | 20    | 23     | 26     |
+| 45         | 21    | 24     | 27     |
+| 50         | 22    | 25     | 28     |
+| 55         | 23    | 26     | 29     |
+| 60         | 24    | 27     | 30     |
+| 65         | 25    | 28     | 31     |
+| 70         | 26    | 29     | 32     |
+| 75         | 27    | 30     | 33     |
+| 80         | 28    | 31     | 34     |
+| 85         | 29    | 32     | 35     |
+| 90         | 30    | 33     | 36     |
+
+
+
+## Altri metodi (avanzati) per il calcolo dei cut-off
+
+Esistono altri metodi per il calcolo dei cut-off. La maggior parte prevedono l’uso di regressioni.
+
+Il vantaggio, rispetto a metodi che prevedono la divisione in fasce è che con questi metodi **non avviene una stratificazione arbitraria**.
+
+Esempi:
+
+- metodo dei Punteggi Equivalenti (Capitani & Laiacona, 2007)
+
+- Alcuni metodi di Crawford (Crawford & Garthwaite, 2006)
+\pause
+Alcuni di questi risolvono il problema della differenza tra _campione_ e _popolazione_.
+
+## Riassunto
+
+Ricordate cosa significa realmente confrontare un valore con i dati normativi.
+
+Ci dice semplicemente quanto è (im)probabile osservare una certa performance, date certe assunzioni.
+
+## Quinto errore
+
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Dimenticarsi della differenza tra campione e popolazione}}
+\end{center}
+```
+
+## Campione e Popolazione nei dati normativi
+
+I dati normativi sono i dati raccolti da un **campione** proveniente da una **popolazione**.
+
+L’interesse è però sempre confrontare la prestazione osservata con i dati della popolazione. Alcuni metodi tengono conto di questa differenza, fornendo dei percentili che sono una stima di quelli che si osserverebbero nella popolazione. Altro modo per pensare a questo problema è che i percentili tengono in considerazione i limiti della dimensione del campione.
+
+**Questi cut-off sono spesso più bassi** (più conservativi nell'identificare un deficit).
+
+## Perché questa distinzione è importante?
+
+![](Figures/normativi_percentili.png){width="80%" fig-align="center"}
+\small
+La figura mostra tre ipotetici campioni (n=25) estratti dalla stessa popolazione.
+
+Il numero sopra indica il cut-off vero (5%) e sotto sono indicati quello ottenuto nei campioni.
+
+## Numerosità minime.
+![](Figures/triangle.png){fig-align="center" width="15%"}
+
+Se si utilizzano metodi che dividono in fasce servono circa **100 soggetti** perché la probabilità di errore nella stima diventi quella nominale.
+
+(si vedano \hyperlink{frame:aggiuntivi}{\textbf{\underline{Materiali Aggiuntivi}}}, ma di base significa che con 100 soggetti per cella il valore è sufficientemente ampio.)
+
+## Fasce ed altre variabili
+
+Da notare che con metodi che usano fasce (es. z-score, medie, etc.), se vogliamo aggiungere altre variabili (es. Stato socio economico, lavoro dei genitori, etc.), dovremmo ulteriormente dividere il campione, con conseguente riduzione delle numerosità.
+
+Campioni più piccole, stime meno buone dei valori a livelli di popolazione.
+
+## Perchè è importante
+
+Se non si tiene conto di questa differenza, i risultati (es. classificazione), potrebbero dipendere molto dal campione con cui si.è confrontato (ma ci interessa veramente?)
+
+Questa è una regola aurea della statistica (a parità di condizioni, più ampio è il campione, meglio è).
+
+
+
+## Sesto errore 
+
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Inferire il cambiamento nel tempo\\ basandosi su metodi inappropriati}}
+\end{center}
+```
+
+
+## Esempio
+
+\small
+_Testiamo un paziente tramite il MoCA._
+
+_Il paziente ottiene un punteggio di 25 ed è sopra cut-off. Dopo 6 mesi viene valuato nuovamente e ottiene un punteggio di 24 ed è sotto cut-off._
+\pause
+
+_Cosa si può concludere?_
+
+
+## Il problema della valutazione nel tempo
+
+È assolutamente normale che un soggetto non ottenga esattamente lo stesso punteggio in due diverse valutazioni.
+
+- *Effetti casuali*: legati alla precisione del test e catturati dall’affidabilità test-retest
+
+- *Effetti sistematici*: il più comune è l’**effetto pratica**
+
+## L'effetto pratica
+
+È l’effetto per cui una seconda valutazione ha un punteggio migliore della precedente. Ci sono varie ragioni alla base dell’effetto pratica.
+
+- Maggiore familirità con la situazione testistica (meno ansia)
+
+- Possibilità di utilizzare strategie scoperte nella prestazione precedente.
+
+## Forme parallele
+
+A volte alcuni test potrebbero avere delle **forme parallele** e cioè una versione uguale del test in cui però gli item sono diversi. 
+
+Nelle forme parallele si introduce inoltre un'ulteriore problema è cioè quello di dimostrare che i due test siano da considerare equivalenti.
+
+Inoltre l’utilizzo di forme parallele non garantisce una protezione dall’effetto pratica (Mondini e Arcara, 2008, si veda anche il test GEMS, Mondini et al., 2022 per un esempio in cui forme parallele hanno comunque effetto pratica).
+
+## Metodi per valutare i cambiamenti nel tempo
+
+Esistono numerosi metodi per valutare i cambiamenti significativi nel tempo (si veda Collie 2002). In tutti questi metodi l’obiettivo è costruire delle soglie (una superiore e una inferiore) suparate le quali inferiamo che la variazione non è riconducibile al caso e, pertanto, è da considerare come signficativa.
+
+## Metodi per valutare i cambiamenti nel tempo
+
+Per farlo quasi tutti i metodi si basano su questa metodologia: 
+
+si prende un **gruppo di individui e li si testa due volte (t0 e t1) in un lasso di tempo entro cui si assume che non sia avvenuto un cambiamento**. Ad esempio soggetti sani testati a t0 e a t1 dopo un mese. Questi soggetti non devono avere fatto training o altro che potrebbe spiegare differenze tra i punteggi.
+
+Ogni differenza tra t0 e t1 sarà dunque riconducibile a imprecisioni del test. A partire da questo (tramite metodi statistici diversi) si costruisce un’intervallo con un limite superiore o inferiore di cambiamento significativo.
+
+## Metodi per valutare i cambiamenti nel tempo
+
+Il principio di questi metodi è spesso analogo a quanto già visto per identificazione di deficit/danno. 
+
+Si costruisce una sorta di distribuzione che ci dice i valori attesi assumendo che non c’è cambiamento (H0) e si va a vedere se il punteggio osservato (o la variazione di punteggio osservata) è così estrema da non essere riconducibile al caso. Se è così allora si inferisce cambiamento (peggioramento/miglioramento) significativo.
+
+## Metodi di valutazione cambiamenti nel tempo
+
+- **RCI** (Reliable Change Index)
+- **mRCI** (modified Reliable Change Index)
+- **Crawford & Garthwaite (2006)**  (regression method)
+
+## Usare il cut-off di normalità per inferire cambiamento nel tempo
+
+Un errore comune che segue dal non seguire questi principi è usare il confronto sopra/sotto cut-off di normalità per inferire se è cambiato nel tempo (es. se prima era sotto cut-off e poi non lo è, è migliorato).
+
+Questo è un errore (nell'errore) da vari punti di vista: il confronto con cut-off non nasce per rispondere alla domanda: l'individuo è cambiato nel tempo?
+
+## Settimo errore
+
+```{=latex}
+\large
+\begin{center}
+\textbf{\textcolor{red}{Dimenticarsi di integrare altre informazioni con i risultati dei test}}
+\end{center}
+```
+
+## Perché interpretazione dei test?
+
+Non basta che un test sia “pubblicato” o “validato” perché sia utilizzabile senza una riflessione critica. 
+
+\pause
+**Non basta acquistare un test per poterlo utilizzare**
+
+\pause
+**Non esistono standard minimi di qualità per un test affinché sia reso disponibile**
+
+\pause
+
+<br>
+
+![](Figures/dispositivo_medico.png){width="30%" fig-align="center"}
+
+## Integrazione 
+![](Figures/Active_collection_2.png)
+
+
+
+## Interpretare i test
+
+L'utilizzo di un test assume **sempre** un interpretazione.
+
+Di seguito sono ricordati alcuni aspetti chiave del _perché_ e in particolare, che nell'utilizzo dei test facciamo delle assunzioni implicite. Dovremmo il più possibile essere consapevoli di queste e di come influenzano le conclusioni che traiamo.
+
+## Assunzioni implicite
+
+Anche semplicemente nell'interpretare valore sotto\\ cut-off $\rightarrow$ deficit nella funzione misurata stiamo assumendo.
+
+- Che il test abbia misurato ciò che intendeva misurare \pause
+- Che l’ansia abbia avuto un ruolo trascurabile \pause
+- Che il soggetto era sufficientemente motivato e non ha finto un deficit. \pause
+- Che eventuali danni ad altre funzioni cognitive non hanno avuto un ruolo 	cruciale. \pause
+- Che i dati normativi erano adeguati per stimare la prestazione del soggetto. \pause
+- etc.
+
+## Accento su integrazione non su soggettività
+
+Alcune interpretazioni sono migliori di altre.
+
+Le interpretazioni più adeguate sono quelle che integrano tutte le informazioni disponibili.
+
+
+## Non tutte le evidenze sono uguali
+![](Figures/triangle.png){fig-align="center" width="15%"}
+
+Per ogni insieme di evidenze sono possibili più interpretazioni. 
+
+Non esiste una formula matematica o algoritmo per dire come combinarle, ma esistono interpretazioni peggiori ed interpretazioni migliori che dipendono da come sono correttamente considerate le evidenze disponibili.
+
+In molti casi non sarà facile dire che si ha un’interpretazione “giusta” in mano, ma solo un’interpretazione supportata dalle evidenze.
+
+## \normalsize Interpretazione di un risultato sotto cut-off come deficit cognitivo
+\small
+
+È importante sottolineare che il fare attenzioni alle assunzioni implicite non significa dubitare di tutto. 
+
+Significa non sottovalutare quelle assunzioni che sono particolarmente critiche perché potrebbero non essere valide. 
+
+Esempi: \pause
+
+- in vari casi non possiamo dare per scontato che i dati normativi siano adeguati.\pause
+- non possiamo dare per scontato che altre funzioni cogntive non di interesse non abbiamo influenzato la performance in un paziente con sospetto danno cerebrale. \pause
+- in contesto forense non possiamo dare per scontato che il paziente non stia simulando.
+
+## Integrazione e ricerca attiva
+![](Figures/Active_collection_2.png)
+
+
+## Esempio 1/2
+\small
+Avete appena completato una valutazione neuropsicologica. La persona testata ha avuto performance nella norma in tutti i test a parte in due test di memoria in cui ha avuto performance al di sopra del cut-off (7° percentile). 
+
+\pause
+La persona è arrivata per sospetto disturbo di memoria segnalato da parenti. Nella sua storia personale è particolarmente ricca (era uno scultore e pittore), sempre legato a circoli culturali e intellettuali. Di recente ha interrotto le sue attività artistiche per passare il tempo ad attività piuttosto ripetitive (mettere in ordine, senza però riuscirci). Ha smesso anche di uscire con amici. Nell'affrontare la valutazione tramite test è sembrato un po' in difficoltà, che è andata aumentando nel corso della valutazione.
+
+
+## Esempio
+\small
+Avete appena completato una valutazione neuropsicologica. La persona testata ha avuto performance nella norma in tutti i test a parte in due test di memoria in cui ha avuto performance al di sopra del cut-off (7° percentile). 
+
+\pause
+La persona è arrivata perché molto sostiene che da quando è andato in pensione non è più così lucida, in particolare che si dimentica le cose, come dove ha lasciato le chiavi o gli occhiali da vista. Non si lamenta di altre modifiche nella sua vita sociale o familiari, che anzi non credono che lui abbia questi problemi. Durante i test di memoria, la persona testata ha chiesto di interromperli dopo pochi item, sostenendo di non essere capace di affrontarli perché troppo difficili.
+
+## Conclusioni
+
+
+Non basta che un test sia “pubblicato” o “validato” perché sia utilizzabile senza una riflessione critica. 
+
+\pause
+**Non basta acquistare un test per poterlo utilizzare senza riflessione**
+
+\pause
+**Non esistono standard minimi di qualità per un test affinché sia reso disponibile**
+
+\pause
+
+<br>
+
+![](Figures/dispositivo_medico.png){width="30%" fig-align="center"}
+
+## Materiali Aggiuntivi
+\label{frame:aggiuntivi}
+
+Puoi scaricare materiali aggiuntivi da questo \href{https://drive.google.com/drive/folders/15IM7YOYKyCpNT-WTDP-vEYpjhBW4cbE2?usp=drive_link}{\textbf{\underline{Link}}}
+
+
+## Grazie dell'attenzione
+```{=latex}
+
+\begin{columns}
+\column{0.5\textwidth}
+\begin{center}
+{\large \textbf{Giorgio Arcara}}\\
+\vspace*{1em}
+giorgio.arcara@unipd.it\\
+giorgio.arcara@gmail.com\\
+\end{center}
+\vfill
+
+\column{0.5\textwidth}
+\begin{center}
+\href{https://giorgioarcara.github.io/oip-book/}{\underline{Oltre i Punteggi}}
+\vspace*{1em}
+\begin{figure}
+\includegraphics[scale=0.15]{Figures/Cover2.png}
+\end{figure}
+{\footnotesize \url{https://oltreipunteggi.substack.com/p/oltre-i-punteggi-presentazione-del}}
+\end{center}
+\end{columns}
+```
+
