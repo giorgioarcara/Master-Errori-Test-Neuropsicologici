@@ -58,3 +58,5 @@ Export_Files/*
 
 # .DS_store
 .DS_Store
+# Domande Wooclap (solo locale)
+Wooclap_domande.md
