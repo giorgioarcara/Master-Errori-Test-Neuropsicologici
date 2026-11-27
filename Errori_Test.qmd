@@ -64,10 +64,18 @@ header-includes:
 - **mistakes basati su regole**: applicare una regola errata.
 - **mistakes basati su conoscenze**: applicare conoscenze sbagliate o non applicare le conoscenze.
 
+## 7 peccati capitali
+
+![](Figures/7sins.png){fig-align="center" width="80%"}
+
+
+
+
+
 ## 7 errori da non commettere
 \small
 
-1. Dimenticarsi che si trattano concetti psicologici.
+1. Dimenticarsi che si stanno trattando concetti psicologici.
 
 2. Fidarsi del nome del test per stabilire cosa misura.
 
@@ -86,7 +94,7 @@ header-includes:
 ```{=latex}
 \large
 \begin{center}
-\textbf{\textcolor{red}{Dimenticarsi che si trattano concetti psicologici}}
+\textbf{\textcolor{red}{Dimenticarsi che si stanno trattando concetti psicologici.}}
 \end{center}
 ```
 
@@ -282,7 +290,7 @@ Vedi \hyperlink{frame:aggiuntivi}{\textbf{\underline{Materiali Aggiuntivi}}}. pe
 
 ## Affidabilità
 
-L’**Affidabilità** (o **Attendibilità**) è la qualità di un test di fornire punteggi consistenti in diverse misurazioni, e può essere quindi intesa come la precisione di un test.
+L’**Affidabilità** (o **Attendibilità**) indica la precisione di un test.
 
 ## Tipi Affidabilità
 
@@ -293,7 +301,7 @@ L’**Affidabilità** (o **Attendibilità**) è la qualità di un test di fornir
 
 ## Affidabilità test-retest
 
-È la qualità di un test di fornire informazioni consistenti in diverse misurazioni, assumendo che non ci sia stato un cambiamento in ciò che è misurato.
+È la qualità di un test di fornire informazioni consistenti in diverse misurazioni nel tempo, assumendo che non ci sia stato un cambiamento in ciò che è misurato.
 \pause
 È spesso considerata la più importante delle affidabilità.
 
@@ -500,7 +508,8 @@ NOTA: Il cut-off NON ci indica la probabilità che il soggetto sia normale o abb
 ```{=latex}
 \center 
 
-\emph{Immaginate di testare 100 lavoratori in un'azienda con un test di memoria che i dati normativi siano stati ottenuti su persone sane. Immaginate inoltre di sapere con certezza (è un esperimento mentale) che i lavoratori siano tutti senza alcun deficit}
+\emph{Immaginate di testare 100 lavoratori in un'azienda con un test di memoria che i dati normativi siano stati ottenuti su persone sane. Immaginate inoltre di sapere con certezza (è un esperimento mentale) che i lavoratori siano tutti senza alcun deficit.}
+
 \pause
 \emph{che percentuale di lavoratori vi aspettate cada al di sotto del cut-off del 5° percentile nel test di memoria?}
 ```
@@ -646,6 +655,11 @@ Ci dice semplicemente quanto è (im)probabile osservare una certa performance, d
 ## Campione e Popolazione nei dati normativi
 
 I dati normativi sono i dati raccolti da un **campione** proveniente da una **popolazione**.
+
+![](Figures/campione_popolazione.png){fig-align="center" width="60%"}
+
+
+## Campione e popolazione in dati normativi (o altri dati)
 
 L’interesse è però sempre confrontare la prestazione osservata con i dati della popolazione. Alcuni metodi tengono conto di questa differenza, fornendo dei percentili che sono una stima di quelli che si osserverebbero nella popolazione. Altro modo per pensare a questo problema è che i percentili tengono in considerazione i limiti della dimensione del campione.
 
@@ -837,18 +851,18 @@ Esempi: \pause
 
 ## Esempio 1/2
 \small
-Avete appena completato una valutazione neuropsicologica. La persona testata ha avuto performance nella norma in tutti i test a parte in due test di memoria in cui ha avuto performance al di sopra del cut-off (7° percentile). 
+_Avete appena completato una valutazione neuropsicologica. La persona testata ha avuto performance nella norma in tutti i test a parte in due test di memoria in cui ha avuto performance al di sopra del cut-off (7° percentile)._
 
 \pause
-La persona è arrivata per sospetto disturbo di memoria segnalato da parenti. Nella sua storia personale è particolarmente ricca (era uno scultore e pittore), sempre legato a circoli culturali e intellettuali. Di recente ha interrotto le sue attività artistiche per passare il tempo ad attività piuttosto ripetitive (mettere in ordine, senza però riuscirci). Ha smesso anche di uscire con amici. Nell'affrontare la valutazione tramite test è sembrato un po' in difficoltà, che è andata aumentando nel corso della valutazione.
+_La persona è arrivata per sospetto disturbo di memoria segnalato da parenti. La sua storia personale è particolarmente ricca di attività (era uno scultore e pittore, sempre legato a circoli culturali e intellettuali). Di recente ha interrotto gran parte del suo lavoro e attività artistiche per passare il tempo per altre attività piuttosto ripetitive (mettere in ordine). Ha smesso anche di uscire con gli amici. Nell'affrontare la valutazione tramite test è sembrato un po' in difficoltà, che è andata aumentando nel corso della valutazione._
 
 
 ## Esempio
 \small
-Avete appena completato una valutazione neuropsicologica. La persona testata ha avuto performance nella norma in tutti i test a parte in due test di memoria in cui ha avuto performance al di sopra del cut-off (7° percentile). 
+_Avete appena completato una valutazione neuropsicologica. La persona testata ha avuto performance nella norma in tutti i test a parte in due test di memoria in cui ha avuto performance al di sopra del cut-off (7° percentile)._
 
 \pause
-La persona è arrivata perché molto sostiene che da quando è andato in pensione non è più così lucida, in particolare che si dimentica le cose, come dove ha lasciato le chiavi o gli occhiali da vista. Non si lamenta di altre modifiche nella sua vita sociale o familiari, che anzi non credono che lui abbia questi problemi. Durante i test di memoria, la persona testata ha chiesto di interromperli dopo pochi item, sostenendo di non essere capace di affrontarli perché troppo difficili.
+_La persona sostiene che da quando è andata in pensione non è più così lucida, in particolare che si dimentica le cose, ad esempio dove ha lasciato le chiavi di casa o gli occhiali da vista. Non si lamenta di altre modifiche nella sua vita sociale o nella relazione familiari. Questi ultimi non credono che la persona abbia dei problemi. Durante i test di memoria, la persona testata chiede di interromperli dopo pochi item, sostenendo di non essere capace di affrontarli perché troppo difficili._
 
 ## Conclusioni
 
